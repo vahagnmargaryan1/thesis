@@ -1,0 +1,22 @@
+Unpacking this zip without a duplicated folder name
+====================================================
+
+The archive contains paths like:
+
+  campaign_36_gmx2024/matrix/...
+  campaign_36_gmx2024/run_all_md_pipeline_36_slurm.sh
+  ...
+
+If you unzip *inside* a directory that is already named "campaign_36_gmx2024",
+you will get:
+
+  .../campaign_36_gmx2024/campaign_36_gmx2024/...
+
+Recommended:
+
+  cd /scratch/users/you/projects/quadro1
+  rm -rf campaign_36_gmx2024
+  unzip campaign_36_gmx2024_server_bundle.zip
+  cd campaign_36_gmx2024
+
+Or unzip into the parent directory only once.

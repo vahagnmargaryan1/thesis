@@ -1,0 +1,126 @@
+# This file was created Thu Apr 30 03:08:43 2026
+# Created by:
+#              :-) GROMACS - gmx hbond-legacy, 2026.1-Homebrew (-:
+# 
+# Executable:   /opt/homebrew/bin/../Cellar/gromacs/2026.1/bin/gmx
+# Data prefix:  /opt/homebrew/bin/../Cellar/gromacs/2026.1
+# Working dir:  /Users/vahagnmargaryan/gromacs/thesis/runs/36_simulation_results/T290_pH_5_5_Na400mM
+# Command line:
+#   gmx hbond-legacy -s md.tpr -f md.xtc -n guanines.ndx -num hbond_GG.xvg -tu ns
+# gmx hbond-legacy is part of G R O M A C S:
+#
+# Great Red Oystrich Makes All Chemists Sane
+#
+@    title "Hydrogen Bonds"
+@    xaxis  label "Time (ns)"
+@    yaxis  label "Number"
+@TYPE xy
+@ view 0.15, 0.15, 0.75, 0.85
+@ legend on
+@ legend box on
+@ legend loctype view
+@ legend 0.78, 0.8
+@ legend length 2
+@ s0 legend "Hydrogen bonds"
+@ s1 legend "Pairs within 0.35 nm"
+         0          21          89
+      0.01          20          90
+      0.02          20          88
+      0.03          20          89
+      0.04          21          90
+      0.05          20          82
+      0.06          19          96
+      0.07          23          91
+      0.08          22          89
+      0.09          23          88
+       0.1          22          87
+      0.11          22          88
+      0.12          23          90
+      0.13          19         100
+      0.14          20          90
+      0.15          22          93
+      0.16          19          91
+      0.17          22          94
+      0.18          23          89
+      0.19          23          99
+       0.2          18          92
+      0.21          20          89
+      0.22          24          89
+      0.23          24          91
+      0.24          22          90
+      0.25          21          81
+      0.26          19          92
+      0.27          21          87
+      0.28          19         102
+      0.29          19         107
+       0.3          18          96
+      0.31          17          95
+      0.32          18          86
+      0.33          20          90
+      0.34          22          96
+      0.35          20          88
+      0.36          15          98
+      0.37          20          99
+      0.38          21          91
+      0.39          23          98
+       0.4          23          88
+      0.41          19          94
+      0.42          18         102
+      0.43          21          93
+      0.44          20          97
+      0.45          17          95
+      0.46          20         102
+      0.47          18          96
+      0.48          19          95
+      0.49          20          89
+       0.5          21          98
+      0.51          17          86
+      0.52          21          88
+      0.53          18          94
+      0.54          19          86
+      0.55          20          85
+      0.56          19          90
+      0.57          21          92
+      0.58          20          94
+      0.59          18         101
+       0.6          21          90
+      0.61          22          97
+      0.62          20          96
+      0.63          20          93
+      0.64          20          92
+      0.65          19          92
+      0.66          19          91
+      0.67          20          97
+      0.68          20          88
+      0.69          17         100
+       0.7          19          96
+      0.71          20          93
+      0.72          17          98
+      0.73          21          97
+      0.74          19          90
+      0.75          20          87
+      0.76          18          94
+      0.77          20          96
+      0.78          21          93
+      0.79          22          95
+       0.8          21          85
+      0.81          18          94
+      0.82          21          83
+      0.83          20          89
+      0.84          21          89
+      0.85          20         101
+      0.86          19          93
+      0.87          18         101
+      0.88          22          98
+      0.89          21          91
+       0.9          20          91
+      0.91          19          95
+      0.92          22          94
+      0.93          22          93
+      0.94          19          91
+      0.95          20          88
+      0.96          17          87
+      0.97          20          85
+      0.98          19          99
+      0.99          20          89
+         1          19          90

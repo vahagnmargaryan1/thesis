@@ -1,0 +1,19 @@
+GROMACS 2024 bundle — build stamp
+=================================
+
+Each run folder under matrix/ contains em.tpr regenerated with:
+
+  GROMACS 2024.5 (conda-forge, macOS arm64, nompi / thread-MPI)
+
+Command used (per run):
+
+  gmx grompp -f mdp/em.mdp -c solvated_ions.gro -p topol.top -o em.tpr -maxwarn 2
+
+This matches GROMACS 2024.x on Linux servers (same major release family). Use the
+same major version for mdrun, or regenerate em.tpr on the server with that gmx.
+
+Note: ions.tpr in each folder was left from the original workflow and is not
+used by run_all_md_pipeline_36.sh after EM starts (the pipeline uses em.tpr,
+then grompp for later stages).
+
+Built: see setup.log lines "grompp_em_tpr_gmx2024.5" in each matrix/* folder.

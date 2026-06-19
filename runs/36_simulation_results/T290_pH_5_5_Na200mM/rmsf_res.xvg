@@ -1,0 +1,39 @@
+# This file was created Thu Apr 30 03:08:42 2026
+# Created by:
+#                  :-) GROMACS - gmx rmsf, 2026.1-Homebrew (-:
+# 
+# Executable:   /opt/homebrew/bin/../Cellar/gromacs/2026.1/bin/gmx
+# Data prefix:  /opt/homebrew/bin/../Cellar/gromacs/2026.1
+# Working dir:  /Users/vahagnmargaryan/gromacs/thesis/runs/36_simulation_results/T290_pH_5_5_Na200mM
+# Command line:
+#   gmx rmsf -s md.tpr -f md.xtc -o rmsf_res.xvg -res
+# gmx rmsf is part of G R O M A C S:
+#
+# GRowing Old MAkes el Chrono Sweat
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+    1   0.0978
+    2   0.1014
+    3   0.0857
+    4   0.0797
+    5   0.1393
+    6   0.1326
+    7   0.0888
+    8   0.0731
+    9   0.0702
+   10   0.0872
+   11   0.1795
+   12   0.1179
+   13   0.0996
+   14   0.0850
+   15   0.0939
+   16   0.0808
+   17   0.0875
+   18   0.0807
+   19   0.0754
+   20   0.0856
+   21   0.0939
+   22   0.1040

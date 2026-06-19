@@ -1,0 +1,39 @@
+# This file was created Thu Apr 30 03:08:46 2026
+# Created by:
+#                  :-) GROMACS - gmx rmsf, 2026.1-Homebrew (-:
+# 
+# Executable:   /opt/homebrew/bin/../Cellar/gromacs/2026.1/bin/gmx
+# Data prefix:  /opt/homebrew/bin/../Cellar/gromacs/2026.1
+# Working dir:  /Users/vahagnmargaryan/gromacs/thesis/runs/36_simulation_results/T330_pH_6_5_Na100mM
+# Command line:
+#   gmx rmsf -s md.tpr -f md.xtc -o rmsf_res.xvg -res
+# gmx rmsf is part of G R O M A C S:
+#
+# S  C  A  M  O  R  G
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+    1   0.1360
+    2   0.1109
+    3   0.1044
+    4   0.1052
+    5   0.2299
+    6   0.1360
+    7   0.1433
+    8   0.0901
+    9   0.1010
+   10   0.0999
+   11   0.2010
+   12   0.1415
+   13   0.1173
+   14   0.1029
+   15   0.1104
+   16   0.0832
+   17   0.1158
+   18   0.1273
+   19   0.0905
+   20   0.0806
+   21   0.0933
+   22   0.1165

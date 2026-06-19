@@ -1,0 +1,36 @@
+# OS junk
+.DS_Store
+
+# Conda / virtual envs
+.conda_*/
+venv/
+__pycache__/
+*.pyc
+
+# Archives / server bundles
+*.zip
+*.tar.gz
+*.tgz
+
+# GROMACS generated binaries & run artifacts
+*.xtc
+*.trr
+*.tpr
+*.cpt
+*.edr
+*.gro
+*.npz
+*.log
+*.out
+*.lock
+\#*\#
+step*.pdb
+mdout.mdp
+
+# Trajectory videos (regenerable)
+*.mp4
+*.gif
+
+# Local upload archive
+thesis_github_upload.zip
+thesis_github_upload/

@@ -1,0 +1,4 @@
+# For first_run_analysis.ipynb, batch_analyze.py, visualize_trajectories.py
+numpy>=1.20
+matplotlib>=3.5
+MDAnalysis>=2.4

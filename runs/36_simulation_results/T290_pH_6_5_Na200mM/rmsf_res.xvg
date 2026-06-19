@@ -1,0 +1,39 @@
+# This file was created Thu Apr 30 03:08:43 2026
+# Created by:
+#                  :-) GROMACS - gmx rmsf, 2026.1-Homebrew (-:
+# 
+# Executable:   /opt/homebrew/bin/../Cellar/gromacs/2026.1/bin/gmx
+# Data prefix:  /opt/homebrew/bin/../Cellar/gromacs/2026.1
+# Working dir:  /Users/vahagnmargaryan/gromacs/thesis/runs/36_simulation_results/T290_pH_6_5_Na200mM
+# Command line:
+#   gmx rmsf -s md.tpr -f md.xtc -o rmsf_res.xvg -res
+# gmx rmsf is part of G R O M A C S:
+#
+# Great Red Oystrich Makes All Chemists Sane
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+    1   0.1000
+    2   0.1142
+    3   0.0923
+    4   0.0979
+    5   0.2694
+    6   0.0902
+    7   0.0801
+    8   0.0842
+    9   0.0945
+   10   0.0950
+   11   0.1439
+   12   0.1028
+   13   0.0948
+   14   0.0762
+   15   0.0674
+   16   0.0654
+   17   0.0772
+   18   0.1006
+   19   0.0744
+   20   0.0828
+   21   0.0868
+   22   0.1314

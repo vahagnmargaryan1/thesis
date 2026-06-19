@@ -1,0 +1,39 @@
+# This file was created Thu Apr 30 03:08:44 2026
+# Created by:
+#                  :-) GROMACS - gmx rmsf, 2026.1-Homebrew (-:
+# 
+# Executable:   /opt/homebrew/bin/../Cellar/gromacs/2026.1/bin/gmx
+# Data prefix:  /opt/homebrew/bin/../Cellar/gromacs/2026.1
+# Working dir:  /Users/vahagnmargaryan/gromacs/thesis/runs/36_simulation_results/T290_pH_7_0_Na200mM
+# Command line:
+#   gmx rmsf -s md.tpr -f md.xtc -o rmsf_res.xvg -res
+# gmx rmsf is part of G R O M A C S:
+#
+# Gromacs Runs One Microsecond At Cannonball Speeds
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+    1   0.1329
+    2   0.1101
+    3   0.0808
+    4   0.0940
+    5   0.1831
+    6   0.1161
+    7   0.0659
+    8   0.0634
+    9   0.0858
+   10   0.1105
+   11   0.1744
+   12   0.0826
+   13   0.0813
+   14   0.0811
+   15   0.0685
+   16   0.0668
+   17   0.0799
+   18   0.1091
+   19   0.0721
+   20   0.0617
+   21   0.0770
+   22   0.0985

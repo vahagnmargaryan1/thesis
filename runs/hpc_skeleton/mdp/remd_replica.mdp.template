@@ -1,0 +1,34 @@
+; REMD replica template — DUPLICATE one file per replica and set ref_t ONLY
+; Then: gmx grompp -f remd_T300.mdp -c conf.gro -p topol.top -o remd_T300.tpr
+;       (repeat for each T), then see manual for multidir mdrun
+; Example temperatures (K): 300, 302, 304, ... (validate exchange rates!)
+integrator              = md
+dt                      = 0.002
+nsteps                  = 5000000
+nstxout-compressed      = 5000
+nstenergy               = 500
+nstlog                  = 500
+continuation            = no
+constraint_algorithm    = lincs
+constraints             = h-bonds
+lincs_iter              = 1
+lincs_order             = 4
+cutoff-scheme           = Verlet
+nstlist                 = 10
+coulombtype             = PME
+rcoulomb                = 1.2
+rvdw                    = 1.2
+DispCorr                = EnerPres
+tcoupl                  = V-rescale
+tc-grps                 = System
+tau_t                   = 1.0
+ref_t                   = 300
+pcoupl                  = Parrinello-Rahman
+pcoupltype              = isotropic
+tau_p                   = 5.0
+ref_p                   = 1.01325
+compressibility         = 4.5e-5
+pbc                     = xyz
+gen_vel                 = yes
+gen_temp                = 300
+gen_seed                = -1
